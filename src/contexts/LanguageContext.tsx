@@ -18,19 +18,19 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.booking': 'Book Consultation',
     'nav.about': 'About',
     'nav.contact': 'Contact',
-    
+
     // Hero
     'hero.headline': 'Design. Build. Distinction.',
     'hero.subtext': 'Bespoke interiors and construction for discerning clients.',
     'hero.cta.consultation': 'Request Consultation',
     'hero.cta.portfolio': 'View Portfolio',
     'hero.cta.booking': 'Book Appointment',
-    
+
     // Philosophy
     'philosophy.title': 'Our Philosophy',
     'philosophy.subtitle': 'Crafted with precision. Designed for timelessness.',
     'philosophy.text': 'Every space tells a story. We create environments that reflect refined taste, uncompromising quality, and enduring elegance. Our approach is deeply personal, collaborating closely with each client to craft spaces that transcend trends.',
-    
+
     // Services
     'services.title': 'Our Services',
     'services.subtitle': 'Tailored solutions for exceptional spaces.',
@@ -45,7 +45,7 @@ const translations: Record<Language, Record<string, string>> = {
     'services.premium.title': 'Premium Home Services',
     'services.premium.desc': 'Comprehensive care for your distinguished residence.',
     'services.cta': 'Enquire Privately',
-    
+
     // Portfolio
     'portfolio.title': 'Selected Works',
     'portfolio.subtitle': 'A glimpse into our crafted spaces.',
@@ -53,7 +53,10 @@ const translations: Record<Language, Record<string, string>> = {
     'portfolio.filter.interiors': 'Interiors',
     'portfolio.filter.architecture': 'Architecture',
     'portfolio.filter.renovation': 'Renovation',
-    
+    'portfolio.filter.modern kitchen': 'Modern Kitchen',
+    'portfolio.filter.modern bedroom': 'Modern Bedroom',
+    'portfolio.filter.tv cupboard': 'TV Cupboard',
+
     // Budget
     'budget.title': 'Project Investment Guide',
     'budget.subtitle': 'Receive a preliminary estimate for your vision.',
@@ -71,7 +74,7 @@ const translations: Record<Language, Record<string, string>> = {
     'budget.result.cta.consultation': 'Request Private Consultation',
     'budget.result.cta.whatsapp': 'Discuss via WhatsApp',
     'budget.qualification.message': 'We appreciate your interest. Our team will review your requirements and reach out to discuss how we might collaborate.',
-    
+
     // Booking
     'booking.title': 'Book a Private Consultation',
     'booking.subtitle': 'Begin a conversation about your vision.',
@@ -88,7 +91,7 @@ const translations: Record<Language, Record<string, string>> = {
     'booking.brief': 'Project Brief (Optional)',
     'booking.submit': 'Confirm Appointment',
     'booking.success': 'Your consultation has been scheduled. We will confirm shortly.',
-    
+
     // About
     'about.title': 'About Luxora',
     'about.story.title': 'Our Story',
@@ -99,7 +102,7 @@ const translations: Record<Language, Record<string, string>> = {
     'about.craft.text': 'Our network of artisans and craftspeople share our commitment to excellence. From joinery to stonework, every element is executed with precision and pride.',
     'about.discretion.title': 'Discretion',
     'about.discretion.text': 'We understand that privacy is paramount. All enquiries and project details are handled with complete confidentiality.',
-    
+
     // Contact
     'contact.title': 'Begin a Conversation',
     'contact.subtitle': 'We welcome the opportunity to discuss your vision.',
@@ -111,12 +114,12 @@ const translations: Record<Language, Record<string, string>> = {
     'contact.address.title': 'Visit Us',
     'contact.phone.title': 'Call Us',
     'contact.email.title': 'Write to Us',
-    
+
     // Footer
     'footer.tagline': 'Crafting distinction since establishment.',
     'footer.privacy': 'All enquiries treated with complete confidentiality.',
     'footer.rights': 'All rights reserved.',
-    
+
     // Common
     'common.loading': 'Loading...',
     'common.error': 'Something went wrong. Please try again.',
@@ -132,19 +135,19 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.booking': 'ஆலோசனை முன்பதிவு',
     'nav.about': 'எங்களை பற்றி',
     'nav.contact': 'தொடர்பு கொள்ள',
-    
+
     // Hero
     'hero.headline': 'வடிவமைப்பு. கட்டுமானம். தனித்துவம்.',
     'hero.subtext': 'விருப்பமான வாடிக்கையாளர்களுக்கான தனிப்பயன் உள்துறை மற்றும் கட்டுமானம்.',
     'hero.cta.consultation': 'ஆலோசனை கோரவும்',
     'hero.cta.portfolio': 'படைப்புகளை காணவும்',
     'hero.cta.booking': 'சந்திப்பை பதிவு செய்க',
-    
+
     // Philosophy
     'philosophy.title': 'எங்கள் தத்துவம்',
     'philosophy.subtitle': 'துல்லியமாக வடிவமைக்கப்பட்டது. காலத்தை தாண்டிய அழகுக்காக.',
     'philosophy.text': 'ஒவ்வொரு இடமும் ஒரு கதையை சொல்கிறது. நாங்கள் நுட்பமான ரசனை, சமரசமற்ற தரம் மற்றும் நிலையான நேர்த்தியை பிரதிபலிக்கும் சூழல்களை உருவாக்குகிறோம்.',
-    
+
     // Services
     'services.title': 'எங்கள் சேவைகள்',
     'services.subtitle': 'விதிவிலக்கான இடங்களுக்கான தனிப்பயன் தீர்வுகள்.',
@@ -159,7 +162,7 @@ const translations: Record<Language, Record<string, string>> = {
     'services.premium.title': 'பிரீமியம் வீட்டு சேவைகள்',
     'services.premium.desc': 'உங்கள் தனித்துவமான வீட்டிற்கான விரிவான பராமரிப்பு.',
     'services.cta': 'தனிப்பட்ட முறையில் விசாரிக்கவும்',
-    
+
     // Portfolio
     'portfolio.title': 'தேர்ந்தெடுக்கப்பட்ட படைப்புகள்',
     'portfolio.subtitle': 'எங்கள் வடிவமைக்கப்பட்ட இடங்களின் பார்வை.',
@@ -167,7 +170,10 @@ const translations: Record<Language, Record<string, string>> = {
     'portfolio.filter.interiors': 'உள்துறை',
     'portfolio.filter.architecture': 'கட்டிடக்கலை',
     'portfolio.filter.renovation': 'புதுப்பித்தல்',
-    
+    'portfolio.filter.modern kitchen': 'நவீன சமையலறை',
+    'portfolio.filter.modern bedroom': 'நவீன படுக்கையறை',
+    'portfolio.filter.tv cupboard': 'தொலைக்காட்சி அலமாரி',
+
     // Budget
     'budget.title': 'திட்ட முதலீட்டு வழிகாட்டி',
     'budget.subtitle': 'உங்கள் கனவுக்கான ஆரம்ப மதிப்பீட்டை பெறுங்கள்.',
@@ -185,7 +191,7 @@ const translations: Record<Language, Record<string, string>> = {
     'budget.result.cta.consultation': 'தனிப்பட்ட ஆலோசனை கோரவும்',
     'budget.result.cta.whatsapp': 'WhatsApp வழியாக விவாதிக்கவும்',
     'budget.qualification.message': 'உங்கள் ஆர்வத்திற்கு நன்றி. எங்கள் குழு உங்கள் தேவைகளை மதிப்பாய்வு செய்து, நாங்கள் எவ்வாறு ஒத்துழைக்கலாம் என்பதை விவாதிக்க தொடர்பு கொள்வோம்.',
-    
+
     // Booking
     'booking.title': 'தனிப்பட்ட ஆலோசனையை பதிவு செய்யவும்',
     'booking.subtitle': 'உங்கள் கனவு பற்றிய உரையாடலைத் தொடங்குங்கள்.',
@@ -202,7 +208,7 @@ const translations: Record<Language, Record<string, string>> = {
     'booking.brief': 'திட்ட சுருக்கம் (விருப்பம்)',
     'booking.submit': 'சந்திப்பை உறுதிப்படுத்தவும்',
     'booking.success': 'உங்கள் ஆலோசனை திட்டமிடப்பட்டுள்ளது. நாங்கள் விரைவில் உறுதிப்படுத்துவோம்.',
-    
+
     // About
     'about.title': 'Luxora பற்றி',
     'about.story.title': 'எங்கள் கதை',
@@ -213,7 +219,7 @@ const translations: Record<Language, Record<string, string>> = {
     'about.craft.text': 'எங்கள் கலைஞர்கள் மற்றும் கைவினைஞர்களின் வலையமைப்பு சிறந்து விளங்குவதற்கான எங்கள் அர்ப்பணிப்பை பகிர்ந்து கொள்கிறது.',
     'about.discretion.title': 'இரகசியத்தன்மை',
     'about.discretion.text': 'தனியுரிமை முக்கியமானது என்பதை நாங்கள் புரிந்துகொள்கிறோம். அனைத்து விசாரணைகளும் திட்ட விவரங்களும் முழு இரகசியத்துடன் கையாளப்படுகின்றன.',
-    
+
     // Contact
     'contact.title': 'உரையாடலைத் தொடங்குங்கள்',
     'contact.subtitle': 'உங்கள் கனவை விவாதிக்க நாங்கள் வரவேற்கிறோம்.',
@@ -225,12 +231,12 @@ const translations: Record<Language, Record<string, string>> = {
     'contact.address.title': 'எங்களை சந்திக்கவும்',
     'contact.phone.title': 'எங்களை அழைக்கவும்',
     'contact.email.title': 'எங்களுக்கு எழுதவும்',
-    
+
     // Footer
     'footer.tagline': 'நிறுவப்பட்டதிலிருந்து தனித்துவத்தை வடிவமைக்கிறோம்.',
     'footer.privacy': 'அனைத்து விசாரணைகளும் முழு இரகசியத்துடன் கையாளப்படுகின்றன.',
     'footer.rights': 'அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.',
-    
+
     // Common
     'common.loading': 'ஏற்றுகிறது...',
     'common.error': 'ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும்.',

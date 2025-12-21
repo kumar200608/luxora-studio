@@ -67,7 +67,7 @@ export default function Contact() {
                     <div>
                       <p className="mb-1">Luxora Design Studio</p>
                       <p className="text-muted-foreground">
-                        123 Design Avenue, Anna Nagar<br />
+                        Anna Nagar<br />
                         Chennai, Tamil Nadu 600040<br />
                         India
                       </p>
@@ -79,14 +79,25 @@ export default function Contact() {
                   <h3 className="text-sm tracking-widest uppercase text-muted-foreground mb-4">
                     {t('contact.phone.title')}
                   </h3>
-                  <div className="flex items-center gap-4">
-                    <Phone className="h-5 w-5 text-accent" />
-                    <a
-                      href="tel:+919876543210"
-                      className="hover:text-accent transition-colors duration-300"
-                    >
-                      +91 98765 43210
-                    </a>
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-4">
+                      <Phone className="h-5 w-5 text-accent" />
+                      <a
+                        href="tel:+919790319640"
+                        className="hover:text-accent transition-colors duration-300"
+                      >
+                        +91 97903 19640
+                      </a>
+                    </div>
+                    <div className="flex items-center gap-4">
+                      <Phone className="h-5 w-5 text-accent opacity-0" />
+                      <a
+                        href="tel:+919003672214"
+                        className="hover:text-accent transition-colors duration-300"
+                      >
+                        +91 90036 72214
+                      </a>
+                    </div>
                   </div>
                 </div>
 

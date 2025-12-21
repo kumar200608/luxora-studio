@@ -56,8 +56,11 @@ export function Footer() {
               <a href="tel:+919790319640" className="block hover:text-primary-foreground transition-colors duration-300">
                 +91 97903 19640
               </a>
+              <a href="tel:+919003672214" className="block hover:text-primary-foreground transition-colors duration-300">
+                +91 90036 72214
+              </a>
               <a href="mailto:luxora.tn@gmail.com" className="block hover:text-primary-foreground transition-colors duration-300">
-                hello@luxora.in
+                luxora.tn@gmail.com
               </a>
             </div>
 
@@ -65,18 +68,16 @@ export function Footer() {
             <div className="mt-8 flex items-center space-x-3">
               <button
                 onClick={() => setLanguage('en')}
-                className={`text-sm transition-colors duration-300 ${
-                  language === 'en' ? 'text-primary-foreground' : 'text-primary-foreground/50'
-                }`}
+                className={`text-sm transition-colors duration-300 ${language === 'en' ? 'text-primary-foreground' : 'text-primary-foreground/50'
+                  }`}
               >
                 EN
               </button>
               <span className="text-primary-foreground/30">|</span>
               <button
                 onClick={() => setLanguage('ta')}
-                className={`text-sm transition-colors duration-300 ${
-                  language === 'ta' ? 'text-primary-foreground' : 'text-primary-foreground/50'
-                }`}
+                className={`text-sm transition-colors duration-300 ${language === 'ta' ? 'text-primary-foreground' : 'text-primary-foreground/50'
+                  }`}
               >
                 தமிழ்
               </button>

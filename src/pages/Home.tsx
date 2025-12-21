@@ -27,12 +27,12 @@ const featuredProjects = [
 const testimonials = [
   {
     text: 'Luxora transformed our vision into a living masterpiece. Their attention to detail and understanding of refined living is unparalleled.',
-    author: 'R. Krishnamurthy',
+    author: 'R.Vadivel',
     location: 'Chennai',
   },
   {
     text: 'The discretion and professionalism throughout our project was exceptional. A truly bespoke experience.',
-    author: 'S. Venkatesh',
+    author: 'V.Kumar',
     location: 'Coimbatore',
   },
 ];
