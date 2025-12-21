@@ -53,10 +53,10 @@ export function Footer() {
             <div className="space-y-3 text-primary-foreground/70">
               <p>Chennai, Tamil Nadu</p>
               <p>India</p>
-              <a href="tel:+919876543210" className="block hover:text-primary-foreground transition-colors duration-300">
-                +91 98765 43210
+              <a href="tel:+919790319640" className="block hover:text-primary-foreground transition-colors duration-300">
+                +91 97903 19640
               </a>
-              <a href="mailto:hello@luxora.in" className="block hover:text-primary-foreground transition-colors duration-300">
+              <a href="mailto:luxora.tn@gmail.com" className="block hover:text-primary-foreground transition-colors duration-300">
                 hello@luxora.in
               </a>
             </div>
